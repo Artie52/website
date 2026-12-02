@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Recording &amp; Mixing | Macevskis Audio</title>
+  <title>Artūrs Mačevskis | Macevskis Audio</title>
   <link rel="preload" href="fonts/Britanica-Black.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;display=swap&amp;text=ART%C5%AARS%20MA%C4%8CEVSKIS">
   <link rel="stylesheet" href="styles/main.css">
   <script src="scripts/main.js" defer></script>
 </head>
@@ -31,22 +32,36 @@
   </header>
 
   <main>
-    <section data-view="recording">
-      <h1 class="visually-hidden">Recording &amp; Mixing</h1>
-      <div class="portfolio-grid" id="audioGrid"></div>
+    <section data-view="recording" data-title="Artūrs Mačevskis">
+      <div class="hero" id="hero">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1>Artūrs Mačevskis</h1>
+          <p>Producer, mixing engineer, videographer</p>
+        </div>
+        <button class="hero-scroll" id="heroScroll" type="button" aria-label="Scroll to recording and mixing projects">
+          <span class="scroll-line" aria-hidden="true"></span>
+          Scroll
+        </button>
+      </div>
+      <h2 class="visually-hidden">Recording &amp; Mixing</h2>
+      <div class="portfolio-grid" id="audioGrid" tabindex="-1"></div>
     </section>
-    <section data-view="videos" hidden>
+    <section data-view="videos" data-title="Music Videos" hidden>
       <h1 class="visually-hidden">Music Videos</h1>
       <div class="portfolio-grid" id="videoGrid"></div>
     </section>
-    <section class="contact-page" data-view="contact" hidden>
-      <p class="contact-label">Contact</p>
-      <h1>Let’s make it<br>sound huge</h1>
-      <p class="contact-description">Open for recording, mixing, mastering, production and music video work. Send the track, a reference or just an idea.</p>
-      <a target="_blank" rel="noopener noreferrer" class="contact-address" id="contactAddress" href="mailto:arturs.macevskis@gmail.com">arturs.macevskis@gmail.com</a>
-      <div class="contact-actions">
-        <button class="copy-address" id="copyAddress" type="button" hidden>Copy address</button>
-        <span id="copyStatus" role="status"></span>
+    <section class="contact-page" data-view="contact" data-title="Contact" hidden>
+      <div class="contact-photo" aria-hidden="true"></div>
+      <div class="contact-content">
+        <p class="contact-label">Contact</p>
+        <h1>Let’s create<br>something.</h1>
+        <p class="contact-description">Open for recording, mixing, mastering, production and music video work. Send the track, a reference or just an idea.</p>
+        <a target="_blank" rel="noopener noreferrer" class="contact-address" id="contactAddress" href="mailto:arturs.macevskis@gmail.com">arturs.macevskis@gmail.com</a>
+        <div class="contact-actions">
+          <button class="copy-address" id="copyAddress" type="button" hidden>Copy address</button>
+          <span id="copyStatus" role="status"></span>
+        </div>
       </div>
     </section>
   </main>

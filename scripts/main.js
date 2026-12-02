@@ -1,143 +1,171 @@
-// ═══════════════════════════════════════════════════════════════════
-  //  PORTFOLIO ITEMS — Edit this array to add / remove projects
-  //  Fields: title, artist, url (YouTube), role, year. Separate credits with +. Use MUSIC VIDEO for video projects.
-  // ═══════════════════════════════════════════════════════════════════
-  const PORTFOLIO_ITEMS = [
-    {
-      title: 'Heartbreaker',
-      artist: 'AMBER CREEK',
-      url: 'https://www.youtube.com/watch?v=CmQo2cJA9JA',
-      role: 'PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Shapeshifter',
-      artist: 'AMBER CREEK',
-      url: 'https://www.youtube.com/watch?v=DBO_JRv5d7g',
-      role: 'PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: "Don't Run Away",
-      artist: 'AMBER CREEK',
-      url: 'https://www.youtube.com/watch?v=JlD63GrqSys',
-      role: 'MUSIC VIDEO + PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Avoidant feat. Distant',
-      artist: 'UNSAINTED',
-      url: 'https://www.youtube.com/watch?v=DKD2wcLvx4E',
-      role: 'PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2024'
-    },
-    {
-      title: 'The Anchorite',
-      artist: 'EREMOS-IX',
-      url: 'https://www.youtube.com/watch?v=2OTNk9fdnWw',
-      role: 'MUSIC VIDEO + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Reverie',
-      artist: 'UNSAINTED',
-      url: 'https://www.youtube.com/watch?v=t8YyC_G28DY',
-      role: 'PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2024'
-    },
-    {
-      title: 'Dead & Gone | Sound Mousse Live @ The Lodge',
-      artist: 'SEVER',
-      url: 'https://www.youtube.com/watch?v=d3Do3N-l-U0',
-      role: 'RECORDING + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Toxic (Rock Cover)',
-      artist: 'BLANK MAGIC',
-      url: 'https://www.youtube.com/watch?v=npFDRGxgqZI',
-      role: 'MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Essential',
-      artist: 'DARYN BLANK',
-      url: 'https://www.youtube.com/watch?v=tBslc5YPKzY',
-      role: 'RECORDING + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Live session at THE LODGE',
-      artist: 'EKLEKTIKA',
-      url: 'https://www.youtube.com/watch?v=rpuk6BXJF44',
-      role: 'RECORDING + MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: 'Shame',
-      artist: 'SEIRA',
-      url: 'https://www.youtube.com/watch?v=v6jKu8A_VHU',
-      role: 'PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: 'Torch',
-      artist: 'SEIRA',
-      url: 'https://www.youtube.com/watch?v=AMy_pgcXjw8',
-      role: 'MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: 'Stay',
-      artist: 'ASKIN feat St.Levica',
-      url: 'https://www.youtube.com/watch?v=prAqZVsLh-k',
-      role: 'MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: 'Swarm City',
-      artist: 'THE MISTO',
-      url: 'https://www.youtube.com/watch?v=PMp3QJgCDtU',
-      role: 'MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: 'Live at Melna Piektdiena [Latvian Annual Metal Awards 2023]',
-      artist: 'SXIMA',
-      url: 'https://www.youtube.com/watch?v=wfCKULsZQeA',
-      role: 'RECORDING + MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: 'The World Of War (LIVE at Fontaine Palace)',
-      artist: 'AMBER CREEK',
-      url: 'https://www.youtube.com/watch?v=3BmQ-CyX8qU',
-      role: 'RECORDING + MIX + MASTER',
-      year: '2025'
-    },
-    {
-      title: '(world) so cold',
-      artist: 'TOMORROW WAS THE WAR',
-      url: 'https://www.youtube.com/watch?v=xCPHiLnGSL0',
-      role: 'MUSIC VIDEO',
-      year: '2026'
-    },
-    {
-      title: 'Put Your Spell On Me',
-      artist: 'AMBER CREEK',
-      url: 'https://www.youtube.com/watch?v=057ETYmok-I',
-      role: 'MUSIC VIDEO + PRODUCTION + RECORDING + MIX + MASTER',
-      year: '2026'
-    },
-    {
-      title: 'Borsch',
-      artist: 'Don Brass',
-      url: 'https://www.youtube.com/watch?v=JLwbOF3tmuc',
-      role: 'MUSIC VIDEO',
-      year: '2026'
-    }
-  ];
-  // ═══════════════════════════════════════════════════════════════════
+// Each project uses title, artist, YouTube url, role, and year.
+// Separate credits with +. Add projects to both lists if they belong in both portfolios.
+const MIXING_PROJECTS = [
+  {
+    title: 'Heartbreaker',
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=CmQo2cJA9JA',
+    role: 'PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Shapeshifter',
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=DBO_JRv5d7g',
+    role: 'PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: "Don't Run Away",
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=JlD63GrqSys',
+    role: 'MUSIC VIDEO + PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Avoidant feat. Distant',
+    artist: 'UNSAINTED',
+    url: 'https://www.youtube.com/watch?v=DKD2wcLvx4E',
+    role: 'PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2024'
+  },
+  {
+    title: 'The Anchorite',
+    artist: 'EREMOS-IX',
+    url: 'https://www.youtube.com/watch?v=2OTNk9fdnWw',
+    role: 'MUSIC VIDEO + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Reverie',
+    artist: 'UNSAINTED',
+    url: 'https://www.youtube.com/watch?v=t8YyC_G28DY',
+    role: 'PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2024'
+  },
+  {
+    title: 'Dead & Gone | Sound Mousse Live @ The Lodge',
+    artist: 'SEVER',
+    url: 'https://www.youtube.com/watch?v=d3Do3N-l-U0',
+    role: 'RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Toxic (Rock Cover)',
+    artist: 'BLANK MAGIC',
+    url: 'https://www.youtube.com/watch?v=npFDRGxgqZI',
+    role: 'MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Essential',
+    artist: 'DARYN BLANK',
+    url: 'https://www.youtube.com/watch?v=tBslc5YPKzY',
+    role: 'RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Live session at THE LODGE',
+    artist: 'EKLEKTIKA',
+    url: 'https://www.youtube.com/watch?v=rpuk6BXJF44',
+    role: 'RECORDING + MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'Shame',
+    artist: 'SEIRA',
+    url: 'https://www.youtube.com/watch?v=v6jKu8A_VHU',
+    role: 'PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'Torch',
+    artist: 'SEIRA',
+    url: 'https://www.youtube.com/watch?v=AMy_pgcXjw8',
+    role: 'MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'Stay',
+    artist: 'ASKIN feat St.Levica',
+    url: 'https://www.youtube.com/watch?v=prAqZVsLh-k',
+    role: 'MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'Swarm City',
+    artist: 'THE MISTO',
+    url: 'https://www.youtube.com/watch?v=PMp3QJgCDtU',
+    role: 'MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'Live at Melna Piektdiena [Latvian Annual Metal Awards 2023]',
+    artist: 'SXIMA',
+    url: 'https://www.youtube.com/watch?v=wfCKULsZQeA',
+    role: 'RECORDING + MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'The World Of War (LIVE at Fontaine Palace)',
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=3BmQ-CyX8qU',
+    role: 'RECORDING + MIX + MASTER',
+    year: '2025'
+  },
+  {
+    title: 'Put Your Spell On Me',
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=057ETYmok-I',
+    role: 'MUSIC VIDEO + PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2026'
+  }
+];
+
+const MUSIC_VIDEO_PROJECTS = [
+  {
+    title: "Don't Run Away",
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=JlD63GrqSys',
+    role: 'MUSIC VIDEO + PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'The Anchorite',
+    artist: 'EREMOS-IX',
+    url: 'https://www.youtube.com/watch?v=2OTNk9fdnWw',
+    role: 'MUSIC VIDEO + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: '(world) so cold',
+    artist: 'TOMORROW WAS THE WAR',
+    url: 'https://www.youtube.com/watch?v=xCPHiLnGSL0',
+    role: 'MUSIC VIDEO',
+    year: '2026'
+  },
+  {
+    title: 'Put Your Spell On Me',
+    artist: 'AMBER CREEK',
+    url: 'https://www.youtube.com/watch?v=057ETYmok-I',
+    role: 'MUSIC VIDEO + PRODUCTION + RECORDING + MIX + MASTER',
+    year: '2026'
+  },
+  {
+    title: 'Имя',
+    artist: 'Symphodia',
+    url: 'https://www.youtube.com/watch?v=zg8hBlOH9n8',
+    role: 'MUSIC VIDEO',
+    year: '2026'
+  },
+  {
+    title: 'Borsch',
+    artist: 'Don Brass',
+    url: 'https://www.youtube.com/watch?v=JLwbOF3tmuc',
+    role: 'MUSIC VIDEO',
+    year: '2026'
+  }
+];
 
   function getYouTubeId(url) {
     const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
@@ -242,6 +270,28 @@ const viewButtons = document.querySelectorAll('.section-nav [data-target-view]')
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let currentView;
 
+const hero = document.getElementById('hero');
+const heroPhoto = hero.querySelector('.hero-photo');
+
+hero.addEventListener('pointermove', event => {
+  if (event.pointerType !== 'mouse' || reduceMotion.matches) return;
+  const { left, top, width, height } = hero.getBoundingClientRect();
+  const x = ((event.clientX - left) / width - 0.5) * 18;
+  const y = ((event.clientY - top) / height - 0.5) * 18;
+  heroPhoto.style.setProperty('--hero-x', `${x}px`);
+  heroPhoto.style.setProperty('--hero-y', `${y}px`);
+});
+
+hero.addEventListener('pointerleave', () => {
+  heroPhoto.style.removeProperty('--hero-x');
+  heroPhoto.style.removeProperty('--hero-y');
+});
+
+document.getElementById('heroScroll').addEventListener('click', () => {
+  audioGrid.focus({ preventScroll: true });
+  audioGrid.scrollIntoView({ behavior: reduceMotion.matches ? 'instant' : 'smooth' });
+});
+
 function showView(animate = false) {
   const update = () => {
     const hash = window.location.hash.slice(1);
@@ -254,8 +304,8 @@ function showView(animate = false) {
       if (button.dataset.targetView === nextView) button.setAttribute('aria-current', 'page');
       else button.removeAttribute('aria-current');
     }
-    const title = views.get(nextView).querySelector('h1').textContent.trim();
-    document.title = `${nextView === 'contact' ? 'Contact' : title} | Macevskis Audio`;
+    const title = views.get(nextView).dataset.title;
+    document.title = `${title} | Macevskis Audio`;
     if (animate) window.scrollTo(0, 0);
   };
 
@@ -270,21 +320,18 @@ showView();
 window.addEventListener('hashchange', () => showView(true));
 document.querySelectorAll('[data-target-view]').forEach(button => {
   button.addEventListener('click', () => {
-    window.location.hash = button.dataset.targetView;
+    if (button.dataset.targetView === currentView) window.scrollTo(0, 0);
+    else window.location.hash = button.dataset.targetView;
   });
 });
 
-for (const item of PORTFOLIO_ITEMS) {
-  const videoId = getYouTubeId(item.url);
-  if (!videoId) continue;
+for (const [grid, projects] of [[audioGrid, MIXING_PROJECTS], [videoGrid, MUSIC_VIDEO_PROJECTS]]) {
+  for (const item of projects) {
+    const videoId = getYouTubeId(item.url);
+    if (!videoId) continue;
 
-  const roles = item.role.split('+').map(role => role.trim()).filter(Boolean);
-  const isVideoCredit = role => /^music video$/i.test(role);
-  if (roles.some(role => !isVideoCredit(role))) {
-    audioGrid.append(buildCard(item, videoId, roles, audioGrid.childElementCount));
-  }
-  if (roles.some(isVideoCredit)) {
-    videoGrid.append(buildCard(item, videoId, roles, videoGrid.childElementCount));
+    const roles = item.role.split('+').map(role => role.trim()).filter(Boolean);
+    grid.append(buildCard(item, videoId, roles, grid.childElementCount));
   }
 }
 
