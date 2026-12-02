@@ -1,185 +1,68 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Artūrs Mačevskis — Audio Engineer · Producer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles/main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recording &amp; Mixing | Macevskis Audio</title>
+  <link rel="preload" href="fonts/Britanica-Black.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" defer></script>
 </head>
 <body>
-
-<!-- SIDEBAR -->
-<aside class="sidebar">
-  <div class="sidebar-nav">
-    <div class="nav-item active" data-section="hero" onclick="navTo('#hero')" title="Home">
-      <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-    </div>
-    <div class="nav-item" data-section="about" onclick="navTo('#about')" title="About">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-    </div>
-    <div class="nav-item" data-section="portfolio" onclick="navTo('#portfolio')" title="Portfolio">
-      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-    </div>
-    <div class="nav-item" data-section="store" onclick="navTo('#store')" title="Store">
-      <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-    </div>
-    <div class="nav-item" data-section="contact" onclick="navTo('#contact')" title="Contact">
-      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-    </div>
-  </div>
-  <div class="sidebar-bottom">
-    <div class="sidebar-line"></div>
-  </div>
-</aside>
-
-<!-- MAIN -->
-<main>
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-photo-sim"></div>
-    <div class="hero-content">
-      <div class="hero-label">[IN_01] MASTER_INPUT — LIVE</div>
-      <span class="hero-name-first">ARTŪRS</span>
-      <span class="hero-name-last">MAČEVSKIS</span>
-      <div class="hero-subtitle">Audio Engineer · Producer</div>
-      <button class="hero-play" onclick="navTo('#portfolio')">
-        <span class="play-icon"></span>
-        Listen to Work
-      </button>
-    </div>
-    <div class="hero-scroll">
-      <div class="scroll-line"></div>
-      SCROLL
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="about-inner fade-in">
-      <div class="about-photo-wrap">
-        <div class="photo-label">[ENGINEER_01]</div>
-        <div class="about-photo-container">
-          <img
-            class="about-photo"
-            src="images/profile.jpg"
-            alt="Vacuum tube audio equipment"
-          />
-          <div class="about-photo-border"></div>
-        </div>
-      </div>
-      <div class="about-text">
-        <div class="section-label">[IN_02] SIGNAL_PATH — ABOUT</div>
-        <h2 class="about-heading">Making music sound <em>the way you want it.</em></h2>
-        <p class="about-body">
-          I've been mixing music for several years, working closely with bands to shape and refine their sound. Whether the goal is something tight and punchy or more raw and atmospheric, I work to make each track sound its best.
-        </p>
-        <blockquote class="about-quote">
-          <p>"If snare sucks - song sucks"</p>
-          <cite>— Personal Philosophy</cite>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- PORTFOLIO -->
-  <section id="portfolio">
-    <div class="section-label">[IN_03] DISCOGRAPHY_MATRIX — PORTFOLIO</div>
-    <div class="portfolio-header fade-in">
-      <h2 class="portfolio-title">Selected <em>Works</em></h2>
-      <p class="portfolio-desc">A curated selection of projects spanning genres, formats, and sonic territories.</p>
-    </div>
-    <div class="portfolio-grid" id="portfolioGrid"></div>
-    <div class="portfolio-track-count" id="trackCount"></div>
-  </section>
-
-  <!-- MODAL -->
-  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
-    <div class="modal-box" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeModal()">
-        [CLOSE] <span class="modal-close-x"></span>
-      </button>
-      <div class="modal-topbar">
-        <div class="modal-topbar-left">
-          <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-          MASTERING_VIEW
-        </div>
-        <div class="modal-live">
-          <div class="modal-live-dot"></div>
-          LIVE
-        </div>
-      </div>
-      <div class="modal-video-wrap" id="modalVideoWrap"></div>
-      <div class="modal-bottombar">
-        <div class="modal-track-title" id="modalTitle"></div>
-        <div class="modal-track-meta" id="modalMeta"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- STORE -->
-  <section id="store">
-    <div class="store-inner fade-in">
-      <div class="store-product-col">
-        <div class="store-product-frame">
-          <div class="store-product-img">
-            <div class="store-img-label">● AVAILABLE</div>
-            <img src="images/product.jpg" alt="Drum Presets Vol. 1" class="product-img">
-          </div>
-          <div class="store-photo-border"></div>
-        </div>
-      </div>
-      <div class="store-info">
-        <div class="store-breadcrumb">SUPERIOR_DRUMMER_3 / PRESET_PACK</div>
-        <h2 class="store-title">Drum <em>Presets</em></h2>
-        <p class="store-desc">
-          Elevate your drum arsenal with custom made presets for superior drummer 3. Presets were made as ready to use out of the box. Perfect fit for songwriting and mixing.
-        </p>
-        <ul class="store-features">
-          <li>Meticulously designed kit presets</li>
-          <li>Modern standart hard hitting drum sound</li>
-          <li>Instant download via Gumroad</li>
-        </ul>
-        <button class="btn-get" onclick="window.open('https://drumscape.gumroad.com/', '_blank')">GET_PRESETS ↗</button>
-        <div class="store-platform">PLATFORM: <span>Superior Drummer 3 required</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="contact-inner fade-in">
-      <h2 class="contact-heading">
-        Let's build something
-        <em>extraordinary.</em>
-      </h2>
-      <p class="contact-desc">
-        Available for mixing, mastering, and production work. Get in touch to discuss your next project.
-      </p>
-      <a class="btn-send" href="mailto:arturs.macevskis@gmail.com?subject=Project%20inquiry">
-        <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9"/></svg>
-        SEND_SIGNAL
+  <header class="site-header">
+    <nav class="section-nav" aria-label="Main navigation">
+      <button type="button" data-target-view="recording" aria-current="page">Recording &amp; Mixing</button>
+      <button type="button" data-target-view="videos">Music Videos</button>
+      <a target="_blank" rel="noopener noreferrer" href="https://drumscape.gumroad.com/">Store</a>
+      <button type="button" data-target-view="contact">Contact</button>
+    </nav>
+    <button type="button" class="wordmark" data-target-view="recording">Macevskis Audio</button>
+    <div class="header-socials">
+      <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@artie52" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>
       </a>
-      <a class="contact-email" href="mailto:arturs.macevskis@gmail.com">arturs.macevskis@gmail.com</a>
-      <div class="social-links">
-        <a class="social-link" href="https://www.youtube.com/@artie52" target="_blank" rel="noopener" title="YouTube">
-          <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02"/></svg>
-        </a>
-        <a class="social-link" href="https://www.instagram.com/artur4ig" target="_blank" rel="noopener" title="Instagram">
-          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        </a>
-        <a class="social-link" href="https://www.facebook.com/arthur.machevskis" target="_blank" rel="noopener" title="Facebook">
-          <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-        </a>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/artur4ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/arthur.machevskis" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-3H14V8c0-1 .4-2 2-2h1.5V3.3A13 13 0 0 0 15 3c-3 0-5 1.8-5 5v2H7v3h3v8z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section data-view="recording">
+      <h1 class="visually-hidden">Recording &amp; Mixing</h1>
+      <div class="portfolio-grid" id="audioGrid"></div>
+    </section>
+    <section data-view="videos" hidden>
+      <h1 class="visually-hidden">Music Videos</h1>
+      <div class="portfolio-grid" id="videoGrid"></div>
+    </section>
+    <section class="contact-page" data-view="contact" hidden>
+      <p class="contact-label">Contact</p>
+      <h1>Let’s make it<br>sound huge</h1>
+      <p class="contact-description">Open for recording, mixing, mastering, production and music video work. Send the track, a reference or just an idea.</p>
+      <a target="_blank" rel="noopener noreferrer" class="contact-address" id="contactAddress" href="mailto:arturs.macevskis@gmail.com">arturs.macevskis@gmail.com</a>
+      <div class="contact-actions">
+        <button class="copy-address" id="copyAddress" type="button" hidden>Copy address</button>
+        <span id="copyStatus" role="status"></span>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="videoDialog" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <form method="dialog" class="modal-controls">
+        <button class="modal-close" autofocus>Close</button>
+      </form>
+      <div class="modal-video" id="modalVideoWrap"></div>
+      <div class="modal-caption">
+        <h2 id="modalTitle"></h2>
+        <p id="modalMeta"></p>
+        <a target="_blank" rel="noopener noreferrer" id="modalWatch">Watch on YouTube</a>
       </div>
     </div>
-  </section>
-
-</main>
-
-<script src="scripts/main.js"></script>
+  </dialog>
 </body>
 </html>
